@@ -1,2 +1,3 @@
-# world-class-website-educating
-World class website educating, built with GoodBuild
+# World class website educating
+
+Built with [GoodBuild](https://goodbuildit.xyz). Edits made in GoodBuild are pushed here automatically.
